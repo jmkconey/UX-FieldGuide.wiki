@@ -9,9 +9,9 @@ More than how it looks.
 * Interaction Principles:
   * Consistency - all door handles look the same
   * Perceivability - door handles at waist level
-* * Learnablility - no instructions to use door
-* * Predictability - push, pull, turn?
-* * Feedback - door opens, sound of me
+  * Learnablility - no instructions to use door
+  * Predictability - push, pull, turn?
+  * Feedback - door opens, sound of me
 
 * Context: Place, time, and meaning.
 * Phases: How does the experience repeat itself.
@@ -22,23 +22,23 @@ Users are human beings.
 
 * The current experience. Map it. Create Experience Map
 * The Research Items
-* * Goals
-* * Priorities
-* * Tasks
-* * Motivations
-* * Barriers
-* * Habits
-* * Relationships
-* * Tools
-* * Environment
+  * Goals
+  * Priorities
+  * Tasks
+  * Motivations
+  * Barriers
+  * Habits
+  * Relationships
+  * Tools
+  * Environment
 * The Who: Don’t forget their human beings.
 * The Why: Users. Stakeholders. Vendors, etc. Not you, the designer.
 * The Data: What is the existing data, then gather new data.
 * The Analysis: Data is misleading. How does the influence your goals?
 * The Prototype: “Strong opinions, loosely held”.
-* * Low Fidelity: Yes make.
-* * Mid Fidelity: Keep good ideas.
-* * High Fidelity: Avoid until Evaluation is done.
+  * Low Fidelity: Yes make.
+  * Mid Fidelity: Keep good ideas.
+  * High Fidelity: Avoid until Evaluation is done.
 * The Evaluation: Map experience now. Improved?
 
 
@@ -53,11 +53,11 @@ Nothing is so perfect. It cannot be improved.
 * Strength: What are most skilled at?
 * Weaknesses: What do you need to get better at?
 * Future of:
-* * Industry
-* * Methods
-* * Tools
-* * Types of Projects
-* * Benefit to Human Beings
+  * Industry
+  * Methods
+  * Tools
+  * Types of Projects
+  * Benefit to Human Beings
 
 ##Tools
 Also too many to list. Thankfully, there is [UX Tools].
